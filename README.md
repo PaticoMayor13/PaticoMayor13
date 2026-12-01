@@ -92,16 +92,6 @@ Estos son los proyectos en los que más he trabajado. La mayoría nacieron en la
 
 ---
 
-## Estadísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PaticoMayor13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PaticoMayor13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lenguajes más usados" />
-
-</div>
-
----
 
 <div align="center">
 
