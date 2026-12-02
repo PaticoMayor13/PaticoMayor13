@@ -19,7 +19,7 @@
 
 ## Sobre mí
 
-Estudiante de **Ingeniería de Sistemas** (9.º semestre) en la **Universidad Central**, Bogotá 🇨🇴. Me muevo entre el **backend** y el **full stack**: APIs con **FastAPI**, interfaces con **React** y datos en **MongoDB**, siempre con pruebas automatizadas y despliegue en la nube.
+Profesional en Ingenieria de Sistemas de la **Universidad Central**, Bogotá 🇨🇴. Me muevo entre el **backend** y el **full stack**: APIs con **FastAPI**, interfaces con **React** y datos en **MongoDB**, siempre con pruebas automatizadas y despliegue en la nube.
 
 Mi proyecto más completo es **MareaDorada Pro**, un sistema de gestión hotelera donde las reservas simultáneas no se pisan entre sí: ante 10 solicitudes por la última habitación, se confirma 1 y se rechazan 9. Lo cubrí con 120 pruebas automatizadas y lo desplegué en Vercel y Render.
 
