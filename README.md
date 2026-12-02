@@ -76,9 +76,9 @@ Estos son los proyectos en los que más he trabajado. La mayoría nacieron en la
 | Repo | De qué va |
 | --- | --- |
 | [MareaDorada Pro](https://github.com/PaticoMayor13/Proyecto_hotel_Arquitectura) | Sistema web de gestión hotelera: reservas con asignación automática de habitación, control de concurrencia, roles (administrador, recepcionista y huésped) y reporte de ventas en PDF. React, FastAPI, MongoDB, 120 pruebas y despliegue en Vercel y Render. |
-| [AppFarmacia](ENLACE-AQUI) | App móvil de domicilios de medicamentos, con y sin receta, para reducir las filas de espera en las farmacias. Expo, TypeScript y Supabase. |
-| [SafeRide](ENLACE-AQUI) | App de alertas de choque para cascos de bicicleta: guarda contactos de emergencia y los notifica ante un choque. Expo, TypeScript y Supabase. |
-| [Predicción de éxito de canciones](ENLACE-AQUI) | Modelos de Machine Learning (regresión Ridge y clasificación con Gradient Boosting) para estimar si una canción tendrá éxito. Python. |
+| [AppFarmacia](https://github.com/SVillaMarUC/AppFarmacia) | App móvil de domicilios de medicamentos, con y sin receta, para reducir las filas de espera en las farmacias. Expo, TypeScript y Supabase. |
+| [SafeRide](https://github.com/sgarayr-sudo/SafeRide) | App de alertas de choque para cascos de bicicleta: guarda contactos de emergencia y los notifica ante un choque. Expo, TypeScript y Supabase. |
+| [Predicción de éxito de canciones](https://github.com/PaticoMayor13/Machine-Learning-Canciones) | Modelos de Machine Learning (regresión Ridge y clasificación con Gradient Boosting) para estimar si una canción tendrá éxito. Python. |
 | [curso_Data_Analytics](https://github.com/PaticoMayor13/curso_Data_Analytics) | Ejercicios y laboratorios de analítica de datos en Python y Jupyter Notebook, con datos sintéticos y datos reales abiertos (SECOP). |
 
 ---
@@ -89,19 +89,6 @@ Estos son los proyectos en los que más he trabajado. La mayoría nacieron en la
 - ☁️ **Fundamentos de AWS, cloud, serverless y operación**, CommitAcademy
 - 🌎 **Inglés B2**
 - 🏅 Reconocimiento en muestra de proyectos, modalidad póster, categoría senior
-
----
-
-## Estadísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PaticoMayor13&show_icons=true&hide_border=false&bg_color=FFFFFF&border_color=E2E8F0&title_color=1E293B&text_color=334155&icon_color=64748B" alt="Estadísticas de GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PaticoMayor13&layout=compact&hide_border=false&bg_color=FFFFFF&border_color=E2E8F0&title_color=1E293B&text_color=334155&icon_color=64748B" alt="Lenguajes más usados" />
-
-</div>
-
----
 
 <div align="center">
 
